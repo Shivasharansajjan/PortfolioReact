@@ -1,0 +1,87 @@
+SHIVASHARANAPPA
+Email:shivasharanbsajjan@gmail.com
+Linkedin: https://www.linkedin.com/in/shivasharan-sajjan-743b62279/
+Mobile: +91-8660835220
+CAREER OBJECTIVE
+Looking forward to acquiring valuable job experience, inking stance on assignments. Aiming to utilize
+my technical know-how and innovative problem-solving abilities in a lively setting. To reach my goal of
+securing a leadership role, I plan to better understand myself in a field with complete dedication and
+broaden my understanding by putting in the effort and learning new technologies.
+EDUCATION
+Name of Institute & Course
+Year of
+Graduation
+Board
+Marks/GPA
+Sambhram Institute of Technology,
+Bachelor of Technology in
+ComputerScience Engineering
+2020-2024
+Visvesvaraya
+Technological
+University
+CGPA: 7.15
+Hiremallur Ishwaran Pu Sci
+College, Dharwad
+2020
+Department Of Pre-
+University Education,
+Karnataka
+Percentage:
+62.66℅
+Government High School
+2018
+Karnataka State
+Examination and
+Assessment Board
+Percentage:
+73.66℅
+SKILLS
+• Front-End Technology : HTML,CSS,ReactJs,Bootstrap.
+• Back-End : Java.
+• Frameworks: Spring Boot, J2EE, Servlets, JSP, JDBC, REST APIs
+• Database: MYSQL, MongoDB.
+• Software Testing:Automation Testing,API Testing ,Cucumber (BDD) ,POM,Slenimu
+• Tools & IDEs:Eclipse, IntelliJ,VS Code, Git, GitHub, MySQL Workbench,Jenkins,CI/CD
+• Soft Skills:Team Player, Time Management, Problem Solving, Creative Thinking
+EXPERIENCE
+• Nano Robotics and Embed Technologies
+Aug 2023 - Sept 2023
+。 This internship had training and focus priority on learning & developing new skills and gaining
+deeper understanding of concepts through hands-on applications.
+• Aqmenz Automation Pvt. Ltd
+Jul 2023 - Sept 2023
+。Acquired valuable practical skills in data analysis, model implementation, and web application
+development during this internship. Full Stack Web Development - An end-to-end Application
+Development
+• Global Quest Technologies
+Jun 2024 - Dec 2024
+。 Java Full Stack Web Development
+• Angodigital Technologies Pvt. Ltd
+Dec 2024 - Present
+。 Automation Test EngineerPROJECTS
+• Wholesale Database Management
+。Developed using the Front end technology like Html, CSS, Bootstrap.
+。Developed using the Back-end technology is Java [J2EE:using MVC Architecture].
+。Developed using the Database layer is MySQL.
+。 Wholesale system is the process of buying the stocks from the buyers and then selling it to the
+customers. It acts as a middle person between the buyers and the sellers. Management system
+ensures the proper dealing and security of the data of the shop
+• Multiple Disease Detection prediction (Major Project)
+。 Web-based program that predicts a user's disease identify various diseases by observing the
+symptoms of patients.
+。 Users registration, input their medical data, receive predictions. It will enable end users to predict
+chronic diseases.
+ACHIEVEMENTS
+• Second prize in inter-college quiz competition.
+• First prize in inter-college cricket League
+HOBBIES
+• Cooking
+• Listening to music
+LANGUAGES
+• English
+• Hindi
+• Kannada
+• Telugu
+
+above give data to use portfolio website useing the HTML,CSS,ReactJs,Bootstrap use this only and give proper response and properly to give the fli structure and the use some animations in web site and card give me and use some icons that related skils
