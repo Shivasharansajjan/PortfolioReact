@@ -3,37 +3,12 @@ import { useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { ExternalLink, Code } from 'lucide-react';
+import { Code } from 'lucide-react';
+import { projectsData } from '@/data/projects';
 
 export default function Projects() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
-
-  const projects = [
-    {
-      title: 'Wholesale Database Management',
-      description: 'A comprehensive system that acts as a middle person between buyers and sellers, managing stock buying and selling processes with secure data handling.',
-      technologies: ['HTML', 'CSS', 'Bootstrap', 'Java', 'J2EE', 'MySQL'],
-      features: [
-        'MVC Architecture implementation',
-        'Secure data management',
-        'Stock tracking and management',
-        'Buyer-seller transaction handling',
-      ],
-    },
-    {
-      title: 'Multiple Disease Detection Prediction',
-      description: 'A web-based application that predicts various diseases by analyzing patient symptoms using machine learning algorithms.',
-      technologies: ['React', 'Python', 'Machine Learning', 'MySQL'],
-      features: [
-        'User registration and authentication',
-        'Medical data input interface',
-        'Disease prediction engine',
-        'Chronic disease identification',
-      ],
-      isMajor: true,
-    },
-  ];
 
   return (
     <section id="projects" className="py-20 bg-muted/20" ref={ref}>
@@ -51,7 +26,7 @@ export default function Projects() {
         </motion.div>
 
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
-          {projects.map((project, index) => (
+          {projectsData.map((project, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 20 }}
