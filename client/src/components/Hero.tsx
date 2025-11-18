@@ -30,11 +30,12 @@ export default function Hero() {
             transition={{ duration: 0.5 }}
             className="relative"
           >
-            <div className="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden border-4 border-primary shadow-lg">
+            {/* square image container only — no mixed circle/rectangle */}
+            <div className="w-48 h-48 md:w-64 md:h-64 lg:w-80 lg:h-80 aspect-square rounded-lg overflow-hidden border-4 border-primary shadow-lg">
               <img
                 src={avatarImage}
                 alt="Shivasharanappa"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-center"
                 data-testid="img-hero-avatar"
               />
             </div>
