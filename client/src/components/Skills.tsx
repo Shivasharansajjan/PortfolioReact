@@ -12,7 +12,8 @@ import {
   FaGithub,
   FaDatabase,
   FaNode,
-  FaCode
+  FaCode,
+  FaPython
 } from 'react-icons/fa';
 import { 
   SiSpringboot, 
@@ -21,7 +22,8 @@ import {
   SiSelenium, 
   SiJenkins,
   SiIntellijidea,
-  SiPostman
+  SiPostman,
+  SiCucumber
 } from 'react-icons/si';
 
 export default function Skills() {
@@ -30,33 +32,25 @@ export default function Skills() {
 
   const skillCategories = [
     {
-      category: 'Frontend',
-      skills: [
-        { name: 'HTML', icon: FaHtml5, color: '#E34F26' },
-        { name: 'CSS', icon: FaCss3Alt, color: '#1572B6' },
-        { name: 'React', icon: FaReact, color: '#61DAFB' },
-        { name: 'Bootstrap', icon: FaBootstrap, color: '#7952B3' },
-      ],
-    },
-    {
-      category: 'Backend',
+      category: 'My Skills',
       skills: [
         { name: 'Java', icon: FaJava, color: '#007396' },
         { name: 'Spring Boot', icon: SiSpringboot, color: '#6DB33F' },
-        { name: 'Node.js', icon: FaNode, color: '#339933' },
-      ],
-    },
-    {
-      category: 'Database',
-      skills: [
         { name: 'MySQL', icon: SiMysql, color: '#4479A1' },
         { name: 'MongoDB', icon: SiMongodb, color: '#47A248' },
+        { name: 'Bootstrap', icon: FaBootstrap, color: '#7952B3' },
+        { name: 'Node.js', icon: FaNode, color: '#339933' },
+        { name: 'React', icon: FaReact, color: '#61DAFB' },
+        { name: 'HTML', icon: FaHtml5, color: '#E34F26' },
+        { name: 'CSS', icon: FaCss3Alt, color: '#1572B6' },
+        { name: 'Selenium', icon: SiSelenium, color: '#43B02A' },
+        { name: 'Cucumber', icon: SiCucumber, color: '#23D96C' },
+        { name: 'Python', icon: FaPython, color: '#3776AB' },
       ],
     },
     {
-      category: 'Testing & Tools',
+      category: 'Tools',
       skills: [
-        { name: 'Selenium', icon: SiSelenium, color: '#43B02A' },
         { name: 'Git', icon: FaGitAlt, color: '#F05032' },
         { name: 'GitHub', icon: FaGithub, color: '#181717' },
         { name: 'Jenkins', icon: SiJenkins, color: '#D24939' },

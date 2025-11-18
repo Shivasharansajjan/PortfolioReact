@@ -55,11 +55,7 @@ export default function About() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground leading-relaxed" data-testid="text-career-objective">
-                  Looking forward to acquiring valuable job experience and making a stance on assignments. 
-                  Aiming to utilize my technical know-how and innovative problem-solving abilities in a 
-                  lively setting. To reach my goal of securing a leadership role, I plan to better understand 
-                  myself in a field with complete dedication and broaden my understanding by putting in the 
-                  effort and learning new technologies.
+                  To secure a Software Development role that allows me to utilize my knowledge of Java, Spring Boot, and full-stacktechnologies, along with my practical experience in automation testing, to build efficient, user- focused, andhigh- performance software solutions.
                 </p>
               </CardContent>
             </Card>

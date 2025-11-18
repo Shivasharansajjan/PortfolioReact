@@ -15,7 +15,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-center md:text-left">
             <p className="text-sm text-muted-foreground">
-              © 2024 Shivasharanappa. Built with <Heart className="inline h-4 w-4 text-red-500 fill-red-500" /> using React & Bootstrap
+              © 2024 Shivasharanappa. Built with using React & Bootstrap
             </p>
           </div>
           

@@ -11,10 +11,10 @@ Your portfolio is built with:
 
 ## 🚀 Running in VS Code (Local Setup)
 
-### Method 1: Download from Replit
+### Method 1: Download from replit
 
 1. **Download the project:**
-   - In Replit, click the three dots menu (⋮) in the top right
+   - In replit, click the three dots menu (⋮) in the top right
    - Select "Download as zip"
    - Extract the zip file to your local machine
 

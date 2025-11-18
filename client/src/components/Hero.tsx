@@ -1,7 +1,8 @@
 import { motion } from 'framer-motion';
 import { ArrowDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import avatarImage from '@assets/generated_images/Professional_developer_headshot_146035ff.png';
+import avatarImage from '@assets/generated_images/my-new-avatar.jpg';
+import Bubbles from '@/components/Bubbles';
 
 export default function Hero() {
   const scrollToSection = (id: string) => {
@@ -19,8 +20,9 @@ export default function Hero() {
   };
 
   return (
-    <section id="hero" className="min-h-screen flex items-center justify-center bg-gradient-to-b from-background to-muted/20 pt-16">
-      <div className="container mx-auto px-4">
+    <section id="hero" className="relative min-h-screen flex items-center justify-center bg-gradient-to-b from-background to-muted/20 pt-16">
+      <Bubbles />
+      <div className="container mx-auto px-4 relative z-10">
         <div className="flex flex-col items-center text-center gap-8 py-16">
           <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
@@ -48,10 +50,10 @@ export default function Hero() {
               Hi, I'm <span className="text-primary">Shivasharanappa</span>
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground font-medium" data-testid="text-hero-role">
-              Front-End Developer & Automation Test Engineer
+              Software Developer & Automation Engineer
             </p>
             <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
-              Passionate about creating innovative solutions and building exceptional web experiences
+              Focused on developing robust applications and engineering smart automation to improve performance and user experience.
             </p>
           </motion.div>
 

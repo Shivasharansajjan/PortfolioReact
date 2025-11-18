@@ -11,15 +11,29 @@ export default function Projects() {
 
   const projects = [
     {
-      title: 'Wholesale Database Management',
-      description: 'A comprehensive system that acts as a middle person between buyers and sellers, managing stock buying and selling processes with secure data handling.',
-      technologies: ['HTML', 'CSS', 'Bootstrap', 'Java', 'J2EE', 'MySQL'],
+      title: 'AIKA IQ',
+      description: 'AIKA IQ is an AI-powered support automation platform designed to help businesses deliver faster and more efficient assistance to customers and employees. The system integrates Chatbots, AI Agents, Voice Assistance, and Live Agent Support to ensure seamless communication and 24/7 availability.',
+      technologies: ['Selenium', 'Java', 'Spring Boot','PostgreSQL', 'React Native'],
       features: [
-        'MVC Architecture implementation',
-        'Secure data management',
-        'Stock tracking and management',
-        'Buyer-seller transaction handling',
+        'Super Admin panel for full system control',
+        'Client-specific customizable chatbot',
+        'Intelligent AI Agent workflows',
+        'Multi-organization access with secure authentication',
+        'Live Agent Support integration',
       ],
+    },
+    {
+      title: 'Poultry Market Space',
+      description: 'A full-featured poultry business management system designed to streamline operations for both Admin and Business Owners. The platform handles customer records, billing cycles, weight tracking, and financial reporting with high accuracy and usability across web and mobile interfaces.',
+      technologies: ['Selenium', 'Java', 'Spring Boot','PostgreSQL', 'React Native'],
+      features: [
+        'Admin & Business Owner dashboards',
+        'Customer registration and profile management',
+        'Pending/Cleared bill management',
+        'Charts and analytics for business insights',
+        'Smooth workflow handling for both web and mobile platforms',
+      ],
+      //isMajor: true,
     },
     {
       title: 'Multiple Disease Detection Prediction',
@@ -31,7 +45,18 @@ export default function Projects() {
         'Disease prediction engine',
         'Chronic disease identification',
       ],
-      isMajor: true,
+      
+    },
+    {
+      title: 'Wholesale Database Management',
+      description: 'A comprehensive system that acts as a middle person between buyers and sellers, managing stock buying and selling processes with secure data handling.',
+      technologies: ['HTML', 'CSS', 'Bootstrap', 'Java', 'J2EE', 'MySQL'],
+      features: [
+        'MVC Architecture implementation',
+        'Secure data management',
+        'Stock tracking and management',
+        'Buyer-seller transaction handling',
+      ],
     },
   ];
 
@@ -62,11 +87,11 @@ export default function Projects() {
             >
               <Card className="h-full hover-elevate transition-all duration-300 group cursor-pointer">
                 <CardHeader>
-                  <div className="flex items-start justify-between gap-2 mb-2">
+              <div className="flex items-start justify-between gap-2 mb-2">
                     <Code className="h-8 w-8 text-primary" />
-                    {project.isMajor && (
+                    {/* {project.isMajor && (
                       <Badge variant="default">Major Project</Badge>
-                    )}
+                    )} */}
                   </div>
                   <CardTitle className="text-xl group-hover:text-primary transition-colors">
                     {project.title}

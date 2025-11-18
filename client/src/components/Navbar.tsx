@@ -51,7 +51,7 @@ export default function Navbar() {
             className="text-xl font-bold text-primary hover-elevate px-3 py-2 rounded-md transition-colors"
             data-testid="link-home"
           >
-            Shivu.
+            Shivasharnappa Sajjan.
           </button>
 
           <div className="hidden md:flex items-center gap-1">
